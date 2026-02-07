@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Maestro",
+  "description": "A comprehensive smart sheet music application powered by Gemini. Features include sheet scanning (AI/Local), playback, MIDI integration, transposition, and AI accompaniment generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
